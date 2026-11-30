@@ -5,7 +5,7 @@
 Python 3.12 or newer with `pandas`, `numpy`, `matplotlib`, `pyarrow`, `scipy`, and Jupyter for the notebooks.
 
 ```
-pip install pandas numpy matplotlib pyarrow scipy
+pip install pandas numpy matplotlib pyarrow scipy jupyter
 ```
 
 ## Data
@@ -35,6 +35,9 @@ Run everything from the repo root, in this order.
 3. `exploration.ipynb`: run all cells (warm-up extras and choice of the stations).
 4. `part1_markov_chains.ipynb`: run all cells (Part I).
 5. `part2_simulation.ipynb`: run all cells (Part II).
+
+To run a notebook, start Jupyter from the repo root with `jupyter notebook`, open the
+notebook and choose Run All. Each notebook takes under a minute.
 
 ## Where each figure and table comes from
 
